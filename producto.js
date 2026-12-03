@@ -3,8 +3,8 @@ const productId = parseInt(params.get('id')) || 1;
 const producto = camisetas.find(c => c.id === productId) || camisetas[0];
 
 const imagenesProducto = [
-  `camisetas/${producto.carpeta}/modelo.jpg`,
-  `camisetas/${producto.carpeta}/detalle.jpg`
+  `Camisetas/${producto.carpeta}/modelo.jpg`,
+  `Camisetas/${producto.carpeta}/detalle.jpg`
 ];
 
 document.title = `${producto.name} | Goldem Street`;
