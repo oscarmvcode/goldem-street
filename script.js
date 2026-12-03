@@ -22,7 +22,7 @@ function goToSlide(index) {
 
   carouselImg.style.opacity = 0.2;
   setTimeout(() => {
-    carouselImg.src = `camisetas/${item.carpeta}/detalle.jpg`;
+    carouselImg.src = `Camisetas/${item.carpeta}/detalle.jpg`;
     carouselLink.href = `producto.html?id=${item.id}`;
     carouselTag.textContent = item.tag;
     carouselTitle.textContent = `${item.name} — $${item.price.toFixed(2)}`;
@@ -62,7 +62,7 @@ const productGrid = document.getElementById('product-grid');
 
 camisetas.forEach(item => {
   const mensajeProducto = `Hola Goldem Street, me interesa la "${item.name}" ¿Me das más información?`;
-  const rutaImagenPreview = `camisetas/${item.carpeta}/modelo.jpg`;
+  const rutaImagenPreview = `Camisetas/${item.carpeta}/modelo.jpg`;
   const urlDetalle = `producto.html?id=${item.id}`;
   
   const card = document.createElement('div');
