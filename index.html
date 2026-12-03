@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Goldem Street | Camisetas Urbanas Exclusivas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Barra superior elegante -->
+  <div class="top-bar">
+    ENVÍOS A TODO EL PAÍS • EDICIONES LIMITADAS DE CAMISETAS
+  </div>
+
+  <!-- Navegación limpia y directa -->
+  <header class="navbar">
+    <div class="logo">GOLDEM <span>STREET</span></div>
+    <nav class="nav-links">
+      <a href="#inicio">Inicio</a>
+      <a href="#lo-mas-buscado">Lo Más Buscado</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a href="#" id="nav-whatsapp" class="btn-nav-wa" target="_blank">
+      WhatsApp Directo
+    </a>
+  </header>
+
+  <!-- Portada Principal (Hero con Carrusel) -->
+  <section id="inicio" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <span class="subtitle">STREETWEAR DE LUJO • DROP 2026</span>
+        <h1>ESTILO URBANO CON SELLO DORADO</h1>
+        <p>Camisetas oversize y cortes limpios con acabados de alto nivel. Diseñadas para destacar en la calle sin perder la elegancia.</p>
+        <a href="#lo-mas-buscado" class="btn-gold">VER LO MÁS BUSCADO</a>
+      </div>
+      
+      <!-- Carrusel automático de todas las camisetas -->
+      <div class="hero-carousel">
+        <div class="carousel-frame">
+          <button id="prev-slide" class="carousel-arrow prev" title="Anterior">&#10094;</button>
+          
+          <a id="carousel-link" href="producto.html?id=1" title="Ver detalles de esta camiseta">
+            <img id="carousel-img" src="camisetas/01/detalle.jpg" alt="Camiseta Goldem Street">
+            <div class="carousel-caption">
+              <span id="carousel-tag">TOP VENTAS</span>
+              <h3 id="carousel-title">Camiseta Sand Urban Graphic</h3>
+            </div>
+          </a>
+
+          <button id="next-slide" class="carousel-arrow next" title="Siguiente">&#10095;</button>
+        </div>
+        <!-- Puntitos indicadores -->
+        <div id="carousel-dots" class="carousel-dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Principal: Lo Más Buscado (Solo Camisetas) -->
+  <section id="lo-mas-buscado" class="catalog-section">
+    <div class="section-header">
+      <span class="section-tag">COLECCIÓN PRINCIPAL</span>
+      <h2>LO MÁS BUSCADO</h2>
+      <p>Haz clic en cualquier diseño para ver los detalles y pedirlo directo por WhatsApp.</p>
+    </div>
+
+    <!-- Cuadrícula de camisetas (se carga con JS) -->
+    <div class="product-grid" id="product-grid"></div>
+  </section>
+
+  <!-- Banner de esencia de marca -->
+  <section class="brand-banner">
+    <div class="banner-box">
+      <h3>DISEÑO Y ACTITUD EN CADA PRENDA</h3>
+      <p>Cada camiseta de Goldem Street combina telas cómodas y resistentes con estampados duraderos y atención personalizada por WhatsApp.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contacto">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <h2>GOLDEM <span>STREET</span></h2>
+        <p>Moda urbana juvenil con esencia elegante. Exclusividad en cada camiseta.</p>
+      </div>
+      <div class="footer-contact">
+        <h4>¿QUIERES UNA CAMISETA?</h4>
+        <p>Atención rápida y personalizada:</p>
+        <a href="#" id="footer-whatsapp" class="btn-gold-outline" target="_blank" rel="noopener noreferrer">
+          CHATEAR POR WHATSAPP : +593 96 712 9568
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Goldem Street. Todos los derechos reservados.
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="#" id="floating-whatsapp" class="whatsapp-float" target="_blank" title="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor">
+      <path d="M16 2C8.28 2 2 8.28 2 16c0 2.47.65 4.88 1.88 7.01L2 30l7.19-1.84A13.93 13.93 0 0016 30c7.72 0 14-6.28 14-14S23.72 2 16 2zm7.66 19.64c-.32.91-1.88 1.74-2.61 1.85-.67.1-1.52.14-2.46-.15-.57-.18-1.3-.42-2.24-.83-3.95-1.71-6.53-5.68-6.73-5.94-.2-.26-1.61-2.14-1.61-4.08 0-1.94 1.02-2.89 1.38-3.29.36-.4.79-.5 1.05-.5.26 0 .53 0 .76.01.24.01.57-.09.89.68.32.78 1.1 2.69 1.2 2.89.1.2.16.43.03.69-.13.26-.2.43-.39.66-.2.23-.41.51-.59.69-.2.2-.4.41-.17.81.23.4 1.02 1.68 2.19 2.72 1.51 1.34 2.78 1.76 3.18 1.96.4.2.63.17.86-.1.23-.26.99-1.15 1.25-1.55.26-.4.53-.33.89-.2.36.13 2.31 1.09 2.71 1.29.4.2.66.3.76.46.1.16.1.94-.22 1.85z"/>
+    </svg>
+  </a>
+  
+  <script src="datos.js?v=2"></script>
+  <script src="script.js"></script>
+</body>
+</html>
